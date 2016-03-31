@@ -14,4 +14,4 @@ Welcome to the info wiki!
 * Use gem installer
 * HttParty is a good rest client library
 * Bundler (Bundler.io) is good dependency manager - claims to be good with managing versions
-**  gemfile is where you specify dependencies
+** gemfile is where you specify dependencies
