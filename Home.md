@@ -18,3 +18,7 @@ Welcome to the info wiki!
 * Controllers contain actions
   * actions specify logic that will be executed when a route is hit with  an http method (GET, POST etc)
 * By convention Controller names are plural while Model names are singular
+
+
+## Other:
+* Supervisord is a good process control tool. http://supervisord.org/introduction.html
