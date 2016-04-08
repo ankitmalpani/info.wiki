@@ -26,3 +26,6 @@ Welcome to the info wiki!
 
 ## Other:
 * Supervisord is a good process control tool. http://supervisord.org/introduction.html
+* For package manager look at Conda (http://conda.pydata.org/docs/intro.html), Pip (other than Pip)
+* For virtual environment - virtulenv, Conda Virtual Machine - VirtualBox or Vagrant
+* 
