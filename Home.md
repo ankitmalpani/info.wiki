@@ -33,3 +33,7 @@ Welcome to the info wiki!
 * Supervisord is a good process control tool. http://supervisord.org/introduction.html
 * For package manager look at Conda (http://conda.pydata.org/docs/intro.html), Pip (other than Pip)
 * For virtual environment - virtulenv, Conda Virtual Machine - VirtualBox or Vagrant
+
+
+## Favorite Stack Overflow pages
+* http://stackoverflow.com/questions/10455947/how-do-homebrew-pip-easy-install-etc-work-so-that-i-can-clean-up
