@@ -10,6 +10,7 @@ Welcome to the info wiki!
 * a better tool to test javascript is 'Node' REPL
 * Most webservices are listed at Programmableweb.com
 * PhantomJS is a headless browser - basically helps in testing
+* Use Emmet plugin in sublime
 
 ## Ruby/Rails:
 * Use gem installer
@@ -24,8 +25,11 @@ Welcome to the info wiki!
   * Spec is just another way of writing unit tests
 
 
+## Sublime Text:
+* Use Package Control for installing various plugins. http://www.packagecontrol.io
+
+
 ## Other:
 * Supervisord is a good process control tool. http://supervisord.org/introduction.html
 * For package manager look at Conda (http://conda.pydata.org/docs/intro.html), Pip (other than Pip)
 * For virtual environment - virtulenv, Conda Virtual Machine - VirtualBox or Vagrant
-* 
