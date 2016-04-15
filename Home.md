@@ -1,16 +1,9 @@
 Welcome to the info wiki!
 
 [Python](https://github.com/ankitmalpani/info/wiki/python)
-* python shell is a helpful resource( REPL ). Just type python on your command line
-* pip installer is a great installer for your python libraries (eg: numpy, pandas etc.)
-* pip is also a good dependency manager
+[WebDev](https://github.com/ankitmalpani/info/wiki/webdev)
 
-## Webdev:
-* use jsfiddle to test html/css (not javascript)
-* a better tool to test javascript is 'Node' REPL
-* Most webservices are listed at Programmableweb.com
-* PhantomJS is a headless browser - basically helps in testing
-* Use Emmet plugin in sublime
+
 
 ## Ruby/Rails:
 * Use gem installer
