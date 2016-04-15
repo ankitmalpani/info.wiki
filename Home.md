@@ -37,7 +37,7 @@ Welcome to the info wiki!
 * Now - 'Supervisor' takes away the need of putting scripts in /etc/init.d and just lets you define some properties in supervisor/conf.d/ and it’ll start/stop/manage applications for you. 
   * Note: You’ll need to put supervisor start/stop script in etc/init.d/
 * ChkConfig - lets you startup applications on system boot.
-* bashrc. or bash .profile is to setup environment/shell on startup.
+* bashrc. or bash .profile is to setup environment/shell on startup.(http://www.joshstaiger.org/archives/2005/07/bash_profile_vs.html)
 
 
 ## Favorite Stack Overflow pages
