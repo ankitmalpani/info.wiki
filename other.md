@@ -7,3 +7,7 @@
   * Note: You’ll need to put supervisor start/stop script in etc/init.d/
 * ChkConfig - lets you startup applications on system boot.
 * bashrc. or bash .profile is to setup environment/shell on startup.(http://www.joshstaiger.org/archives/2005/07/bash_profile_vs.html)
+
+## Understanding /etc/init.d
+http://www.linux-tutorial.info/modules.php?name=ManPage&sec=7&manpage=init.d
+
