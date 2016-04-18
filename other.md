@@ -11,3 +11,7 @@
 ## Understanding /etc/init.d
 http://www.linux-tutorial.info/modules.php?name=ManPage&sec=7&manpage=init.d
 
+## Note about OSX package managers
+* http://www.slant.co/topics/511/~mac-package-managers
+* http://rkulla.blogspot.com/2014/03/the-path-to-homebrew.html
+
