@@ -15,3 +15,5 @@ http://www.linux-tutorial.info/modules.php?name=ManPage&sec=7&manpage=init.d
 * http://www.slant.co/topics/511/~mac-package-managers
 * http://rkulla.blogspot.com/2014/03/the-path-to-homebrew.html
 
+# Developer's Mac setupything except 
+* Good set - includes all except Java/Eclipse etc https://github.com/nicolashery/mac-dev-setup
