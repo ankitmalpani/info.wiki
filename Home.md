@@ -9,4 +9,5 @@ Welcome to the info wiki!
 
 ## Favorite Stack Overflow pages
 * http://stackoverflow.com/questions/10455947/how-do-homebrew-pip-easy-install-etc-work-so-that-i-can-clean-up
+* http://stackoverflow.com/questions/111102/how-do-javascript-closures-work
 
